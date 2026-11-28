@@ -1,0 +1,192 @@
+:root {
+    --primary-color: #36092d;
+    --secondary-color: #d3ccd1;
+    --bg-color: #ffffff;
+    --text-color: #111827;
+    --border-color: #9ca3af;
+    --white: #ffffff;
+}
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header, footer {
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 1.25rem;
+}
+
+header h1 {
+    font-size: 1.75rem;
+    font-weight: 700;
+}
+
+main {
+    flex: 1;
+    width: 100%;
+    max-width: 500px;
+    margin: 1.5rem auto;
+    padding: 0 1rem;
+}
+
+.review-form, .confirmation-card {
+    background-color: var(--secondary-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+    margin-bottom: 1.25rem;
+    border: none;
+}
+
+label, legend {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 0.4rem;
+    color: var(--primary-color);
+}
+
+.required {
+    color: #b91c1c;
+}
+
+.optional, .sub-label {
+    font-weight: 400;
+    font-size: 0.85rem;
+    color: #374151;
+}
+
+select,
+input[type="date"],
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    font-size: 1rem;
+    font-family: inherit;
+    background-color: var(--white);
+    color: var(--text-color);
+}
+
+select:focus,
+input:focus,
+textarea:focus {
+    outline: 2px solid var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+/* star rating styling */
+.rating-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.25rem 0.5rem;
+}
+
+.rating-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+.rating-item label {
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: var(--text-color);
+    margin: 0;
+    cursor: pointer;
+    letter-spacing: 1px;
+}
+
+.rating-item input[type="radio"] {
+    width: 1.35rem;
+    height: 1.35rem;
+    margin: 0;
+    cursor: pointer;
+    accent-color: var(--primary-color);
+}
+/* checkboxes */
+.checkbox-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.checkbox-item input[type="checkbox"] {
+    width: 1.2rem;
+    height: 1.2rem;
+    margin-right: 0.6rem;
+    cursor: pointer;
+}
+
+.checkbox-item label {
+    margin: 0;
+    font-weight: 400;
+    color: var(--text-color);
+    cursor: pointer;
+}
+
+/* submit & back buttons */
+.submit-btn, .back-btn {
+    display: block;
+    width: 100%;
+    padding: 0.85rem;
+    background-color: var(--primary-color);
+    color: var(--white);
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.submit-btn:hover, .back-btn:hover {
+    background-color: #43285e;
+}
+
+/* confirmation card */
+.confirmation-card {
+    text-align: center;
+}
+
+.confirmation-card h2 {
+    color: var(--primary-color);
+    margin-bottom: 0.75rem;
+}
+
+.counter-box {
+    background-color: var(--white);
+    padding: 1rem;
+    margin: 1.25rem 0;
+    border-radius: 4px;
+    border: 1px solid var(--border-color);
+    font-size: 1.1rem;
+}
+
+footer p {
+    font-size: 0.9rem;
+    margin: 0.2rem 0;
+}
