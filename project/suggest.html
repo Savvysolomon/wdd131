@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Port Harcourt Eats & Hangouts | Suggest a Spot</title>
+    <meta name="description" content="Discover affordable restaurants, street food, and casual hangouts across Port Harcourt.">
+    <meta name="author" content="Solomon Umoh">    
+    
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    
+    <!-- base styles -->
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/larger.css" media="(min-width: 768px)">
+    
+    <!-- scripts -->
+    <script src="scripts/main.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand">
+              <img src="images/ph-eats-logo-white.png" alt="Port Harcourt Eats &amp; Hangouts Logo" class="brand-logo" width="30" height="30">
+                <span class="brand-short">PH Eats</span>
+                <span class="brand-full">Port Harcourt Eats &amp; Hangouts</span>
+            </a>
+
+            <button id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">&#9776; Menu</button>
+            <nav id="primary-nav" class="main-nav">
+                <a href="index.html" class="active">Home</a>
+                <a href="directory.html">Directory</a>
+                <a href="suggest.html">Suggest</a>
+                <a href="directory.html#saved" class="nav-badge">Must-Try list(<span id="saved-count">0</span>)</a>
+            </nav>
+        </div>
+    </header>
+
+      <main class="suggest-layout">
+    <section class="form-panel">
+      <h1>Suggest a Local Food Spot</h1>
+      <p>Know an underrated buka, grill stand, or hangout in Port Harcourt? Add it below to share with fellow food lovers.</p>
+
+      <form id="suggest-form">
+        <div class="filter-group">
+          <label for="spot-name">Spot Name *</label>
+          <input type="text" id="spot-name" name="spotName" required placeholder="e.g., Mama Caro Bole Joint">
+        </div>
+
+        <div class="filter-group">
+          <label for="spot-area">Neighborhood / Area *</label>
+          <select id="spot-area" name="spotArea" required>
+            <option value="">-- Select an area --</option>
+            <option value="New GRA">New GRA</option>
+            <option value="Peter Odili Road">Peter Odili Road</option>
+            <option value="Choba">Choba / Alakahia</option>
+            <option value="Rumuokoro">Rumuokoro</option>
+            <option value="D-Line">D-Line</option>
+          </select>
+        </div>
+
+        <fieldset class="filter-group">
+          <legend>Price Tier *</legend>
+          <label><input type="radio" name="priceTier" value="Budget" required> Budget (Under ₦3,000)</label>
+          <label><input type="radio" name="priceTier" value="Mid-Range"> Mid-Range (₦3,000 – ₦8,000)</label>
+        </fieldset>
+
+        <div class="filter-group">
+          <label for="spot-dish">Must-Order Dish *</label>
+          <input type="text" id="spot-dish" name="spotDish" required placeholder="e.g., Roasted Bole & Grilled Fish">
+        </div>
+
+        <div class="filter-group">
+          <label for="spot-notes">Why do you recommend it?</label>
+          <textarea id="spot-notes" name="spotNotes" rows="3" placeholder="Share tips on portion size, best time to visit, or seating..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary">Submit Recommendation</button>
+      </form>
+
+      <div id="form-feedback" aria-live="polite"></div>
+    </section>
+
+    <aside class="saved-panel">
+      <h2>Your Community Submissions</h2>
+      <p>Spots you submit are saved right in your browser.</p>
+      <div id="user-submissions-list"></div>
+    </aside>
+  </main>
+
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>
+            <strong>Port Harcourt Eats &amp; Hangouts</strong>
+            <p>&copy; <span id="current-year">2026</span> Solomon Umoh | Port Harcourt, Nigeria | WDD131</p>
+            </div>
+
+        <nav class="footer-links" aria-label="Footer navigation">
+            <a href="directory.html">Directory</a>
+            <a href="suggest.html">Suggest</a>
+            <a href="references.html">References</a>
+        </nav>
+        
+        </div>
+    </footer>
+</body>
+</html>

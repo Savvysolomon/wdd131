@@ -1,0 +1,248 @@
+:root {
+    --primary-color: #00643a;
+    --accent-color: #ff0000;
+    --bg: #faf9f6;
+    --surface: #ffffff;
+    --text: #1e293b;
+    --border: #cbd5e1;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Poppins', sans-serif;
+    color: var(--primary-color);
+}
+
+/* header and mobile nav styles */
+.site-header {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    padding: 1rem;
+}
+
+.header-inner {
+    max-width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    color: #ffffff;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.brand-logo {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  border-radius: 6px; /* Optional: softens square corners; use 50% if your logo is circular */
+  flex-shrink: 0;
+}
+
+
+.brand-full {
+    display: none;
+}
+
+#menu-toggle {
+    background: transparent;
+    border: 1px solid #ffffff;
+    color: #ffffff;
+    padding: 0.4rem 0.75rem;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.main-nav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+
+.main-nav.open {
+    display: flex;
+}
+
+.main-nav a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 0.4rem 0.6rem;
+    border-radius: 4px;
+}
+
+.main-nav a.active {
+    border-bottom: 2px solid var(--accent-color);
+    font-weight: 600;
+}
+
+.nav-badge {
+    background-color: var(--accent-color);
+    font-weight: 600;
+}
+
+
+/* layout containers */
+main {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 1.5rem 1rem;
+}
+
+.hero {
+    display: grid;
+    gap: 1.5rem;
+    padding: 1.5rem 0;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 2rem;
+}
+
+.hero-eyebrow {
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent-color);
+}
+
+.hero h1 {
+    font-size: 2.2rem;
+    line-height: 1.15;
+    margin: 0.5rem 0 1rem;
+}
+
+.hero img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    border-bottom: 4px solid var(--primary-color);
+    border-top: 4px solid var(--primary-color);
+    object-fit: cover;
+}
+
+/* buttons */
+.btn-primary {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: #ffffff;
+    padding: 0.75rem 1.25rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 1rem;
+}
+
+/* filter bar & cards */
+.filter-controls {
+    display: grid;
+    gap: 1rem;
+    margin: 1.25rem 0 2rem;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+select, input, textarea {
+    padding: 0.65rem;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1rem;
+    background-color: var(--surface);
+}
+
+.card-grid {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.spot-card {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--primary-color);
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 2rem;
+}
+
+.spot-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    flex-grow: 1;
+}
+
+.save-btn {
+    margin-top: auto;
+    padding: 0.65rem;
+    border: 1px solid var(--primary-color);
+    background-color: var(--surface);
+    color: var(--primary-color);
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.save-btn.saved {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+    color: #ffffff;
+}
+
+/* footer styles */
+footer {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    padding: 2rem 1rem;
+    margin-top: 3rem;
+    text-align: center;
+}
+
+.footer-inner {
+    max-width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.footer-links {
+    display: flex;
+    gap: 1.25rem;
+}
+
+.footer-links a {
+    color: #ffffff;
+}

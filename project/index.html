@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Port Harcourt Eats & Hangouts | Home</title>
+    <meta name="description" content="Discover affordable restaurants, street food, and casual hangouts across Port Harcourt.">
+    <meta name="author" content="Solomon Umoh">    
+    
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    
+    <!-- base styles -->
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/larger.css" media="(min-width: 768px)">
+    
+    <!-- scripts -->
+    <script src="scripts/main.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand">
+               <img src="images/ph-eats-logo-white.png" alt="Port Harcourt Eats &amp; Hangouts Logo" class="brand-logo" width="30" height="30">
+                <span class="brand-short">PH Eats</span>
+                <span class="brand-full">Port Harcourt Eats &amp; Hangouts</span>
+            </a>
+
+            <button id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">&#9776; Menu</button>
+            <nav id="primary-nav" class="main-nav">
+                <a href="index.html" class="active">Home</a>
+                <a href="directory.html">Directory</a>
+                <a href="suggest.html">Suggest</a>
+                <a href="directory.html#saved" class="nav-badge">Must-Try list(<span id="saved-count">0</span>)</a>
+            </nav>
+        </div>
+    </header>
+    
+          <main>
+    <!-- hero section -->
+    <section class="hero">
+      <div class="hero-content">
+        <p class="hero-eyebrow">Your Local Food Guide</p>
+        <h1>Good food. Great hangouts. Right here in PH.</h1>
+        <p>Discover affordable restaurants, evening suya grills, and local bole spots across Port Harcourt without guesswork.</p>
+        <a href="directory.html" class="btn-primary">Explore spots &rarr;</a>
+      </div>
+      <div class="hero-media">
+        <img src="images/hero_port_harcourt_bole.webp" alt="Platter of roasted bole, grilled fish, and spicy pepper sauce in Port Harcourt" width="600" height="420">
+      </div>
+    </section>
+
+    <!-- featured neighborhoods / highlights -->
+    <section class="featured-section">
+      <h2>Popular Port Harcourt Food Hubs</h2>
+      <p>From student-friendly joints near Choba to evening lounges on Peter Odili Road, explore where locals eat best.</p>
+      <div class="cards-grid">
+        <article class="spot-card">
+          <img src="images/wood-house-port-harcourt.webp" alt="Casual dining spot in New GRA Port Harcourt" loading="lazy" width="400" height="200">
+          <div class="card-body">
+            <h3>New GRA</h3>
+            <p>Ideal for weekend hangouts, late-night grills, and relaxed cafes with steady power and seating.</p>
+            <a href="directory.html" class="save-btn">Browse New GRA Spots</a>
+          </div>
+        </article>
+
+        <article class="spot-card">
+          <img src="images/suya-spot-peter-odili.webp" alt="Evening suya grill on Peter Odili Road" loading="lazy" width="400" height="200">
+          <div class="card-body">
+            <h3>Peter Odili Road</h3>
+            <p>Known for busy evening suya corners, shawarma stands, and quick takeout meals along the main strip.</p>
+            <a href="directory.html" class="save-btn">Browse Odili Road Spots</a>
+          </div>
+        </article>
+
+        <article class="spot-card">
+          <img src="images/helena-choba-port-harcourt.webp" alt="Affordable student meal near Choba" loading="lazy" width="400" height="200">
+          <div class="card-body">
+            <h3>Choba &amp; Alakahia</h3>
+            <p>Student-budget bukas, fresh native soups, and generous bole portions near the university axis.</p>
+            <a href="directory.html" class="save-btn">Browse Choba Spots</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- practical local dining tips -->
+    <section class="tips-section">
+      <h2>Quick Local Dining Tips</h2>
+      <ul>
+        <li><strong>Best Time for Bole &amp; Fish:</strong> Most roadside bole stands fire up their grills between 12:30 PM and 6:00 PM—go before 5:00 PM for fresh Titus or croaker fish.</li>
+        <li><strong>Suya Hours:</strong> Evening suya spots on Peter Odili Road and Evo Road usually start serving hot skewers from 6:30 PM onward.</li>
+        <li><strong>Payment Options:</strong> Larger restaurants accept bank transfers and POS cards, while smaller street vendors prefer instant transfers or small cash notes.</li>
+      </ul>
+    </section>
+  </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>
+            <strong>Port Harcourt Eats &amp; Hangouts</strong>
+            <p>&copy; <span id="current-year">2026</span> Solomon Umoh | Port Harcourt, Nigeria | WDD131</p>
+            </div>
+
+        <nav class="footer-links" aria-label="Footer navigation">
+            <a href="directory.html">Directory</a>
+            <a href="suggest.html">Suggest</a>
+            <a href="references.html">References</a>
+        </nav>
+        
+        </div>
+    </footer>
+</body>
+</html>

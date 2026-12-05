@@ -1,0 +1,45 @@
+ .brand-short {
+    display: none;
+ }
+
+ .brand-full{
+    display: inline;
+ }
+
+#menu-toggle {
+    display: none;
+}
+
+.main-nav {
+    display: flex;
+    width:auto;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 0;
+    gap: 1.2rem;
+}
+
+.hero {
+    grid-template-columns: 1.1fr 1fr;
+    align-items: center;
+    padding: 2.5rem 0;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.filter-controls {
+    grid-template-columns: repeat(3, 1fr) auto;
+    align-items: end;
+}
+
+.cards-grid {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.footer-inner {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}

@@ -1,6 +1,7 @@
 :root {
   --primary: #004e27;
   --accent: #ff0000;
+  --accent-dark: #c80000;
   --bg: #FAF9F6;
   --surface: #FFFFFF;
   --text: #1E293B;
@@ -73,10 +74,10 @@ ul {
   border: 1px solid var(--border);
 }
 
-.primary { background-color: #004e27; color: #FFFFFF; }
-.accent { background-color: #ff0000; color: #FFFFFF; }
-.bg { background-color: #FAF9F6; color: #1E293B; }
-.text { background-color: #1E293B; color: #FFFFFF; }
+.primary { background-color: var(--primary); color: #FFFFFF; }
+.accent { background-color: var(--accent-dark); color: #FFFFFF; border: 2px solid var(--accent); }
+.bg { background-color: var(--bg); color: var(--text); }
+.text { background-color: var(--text); color: #FFFFFF; }
 
 .wireframe-grid {
   display: grid;
@@ -98,4 +99,3 @@ figcaption {
   margin-top: 0.5rem;
   font-weight: 600;
 }
-
