@@ -191,3 +191,31 @@ footer p {
     font-size: 0.9rem;
     margin: 0.2rem 0;
 }
+
+
+/* desktop & tablet viewports */
+@media screen and (min-width: 600px) {
+    main {
+        max-width: 600px;
+        margin: 2rem auto;
+    }
+
+    .review-form, .confirmation-card {
+        padding: 2rem;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    /* display checkboxes in a neat 2-column grid on wider screens */
+    .checkbox-group {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.5rem 1rem;
+    }
+
+    .checkbox-group legend {
+        grid-column: 1 / -1;
+    }
+}
